@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **Archived:** this project has been superseded by
+> **[dsh-gsd](https://github.com/pfmiles/dsh-gsd)** and this repository is no longer maintained.
+> For new installs use `dsh plugin --profile <name> add dsh-gsd`; to move an existing
+> `install-gsd-dsh` deployment over, follow the
+> [migration guide](https://github.com/pfmiles/dsh-gsd/blob/main/docs/MIGRATION.md).
+> The installer script remains available for bulk provisioning and fully offline installs.
+
 # install-gsd-dsh
 
 > Put [GSD Core](https://github.com/open-gsd/gsd-core) — a spec-driven, context-engineering
